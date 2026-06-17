@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coursera Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">coursera</div>
+    <div class="checkout-text">Secure Checkout</div>
+</header>
+
+<div class="container">
+
+    <div class="course-section">
+
+        <span class="badge">Specialization</span>
+
+        <h1>Computer Forensics Specialization</h1>
+
+        <p class="description">
+            Learn Digital Forensics, Cyber Crime Investigation,
+            Network Forensics, Malware Analysis, Evidence Collection,
+            Incident Response, and Computer Security through practical
+            case studies and real-world projects.
+        </p>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <h3>Duration</h3>
+                <p>6 Months</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Projects</h3>
+                <p>10+ Case Studies</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Certificate</h3>
+                <p>Included</p>
+            </div>
+
+        </div>
+
+        <div class="highlights">
+
+            <h2>Skills You'll Gain</h2>
+
+            <ul>
+                <li>Digital Evidence Collection</li>
+                <li>Cyber Crime Investigation</li>
+                <li>Network Forensics</li>
+                <li>Malware Analysis</li>
+                <li>Incident Response</li>
+                <li>Mobile Device Forensics</li>
+                <li>Evidence Documentation</li>
+                <li>Security Auditing</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="payment-card">
+
+        <h2>Complete Your Purchase</h2>
+
+        <div class="qr-section">
+
+            <img src="WhatsApp Image 2026-06-17 at 10.32.06 PM.jpeg" alt="UPI QR Code">
+
+            <h3>Scan QR & Pay</h3>
+
+            <label>UPI ID</label>
+
+            <input
+                type="text"
+                value="7066488121@ybi"
+                readonly>
+
+        </div>
+
+        <div class="summary">
+
+            <div class="price-row">
+                <span>Course Fee</span>
+                <span>₹7,999</span>
+            </div>
+
+            <div class="price-row">
+                <span>Certificate Fee</span>
+                <span>Included</span>
+            </div>
+
+            <hr>
+
+            <div class="price-row total">
+                <span>Total</span>
+                <span>₹7,999</span>
+            </div>
+
+        </div>
+
+        <button onclick="payNow()">
+            I've Completed Payment
+        </button>
+
+    </div>
+
+</div>
+
+<div class="receipt-overlay" id="receiptOverlay">
+
+    <div class="receipt-card">
+
+        <div class="success-icon">✓</div>
+
+        <h2>Payment Successful</h2>
+
+        <p class="success-text">
+            Thank you for your purchase.
+        </p>
+
+        <div class="receipt-details">
+
+            <p>
+                <strong>Course:</strong>
+                Computer Forensics Specialization
+            </p>
+
+            <p>
+                <strong>Amount Paid:</strong>
+                ₹7,999
+            </p>
+
+            <p>
+                <strong>UPI ID:</strong>
+                7066488121@ybi
+            </p>
+
+            <p>
+                <strong>Transaction ID:</strong>
+                <span id="transactionId"></span>
+            </p>
+
+            <p>
+                <strong>Date:</strong>
+                <span id="paymentDate"></span>
+            </p>
+
+        </div>
+
+        <button onclick="window.print()">
+            Print Receipt
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
